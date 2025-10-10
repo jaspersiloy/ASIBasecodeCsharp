@@ -2,14 +2,30 @@
 ## _ASI Bridge/JumpStart Program BaseCode_
 
 This is the base code that will be used during the bridge and jumpstart program.
-```
-```
+
+---
+
+## 🎉 NEW: Product CRUD System Available!
+
+### 🚀 Application is RUNNING
+- **HTTPS**: https://localhost:6925
+- **HTTP**: http://localhost:6926
+- **Login**: UserId: `admin` | Password: `admin123`
+
+### 📖 Quick Links
+- [SUCCESS_SUMMARY.md](SUCCESS_SUMMARY.md) - **START HERE** for complete guide
+- [QUICK_START_GUIDE.md](QUICK_START_GUIDE.md) - Step-by-step instructions
+- [PRODUCT_CRUD_DOCUMENTATION.md](PRODUCT_CRUD_DOCUMENTATION.md) - Technical details
+
+---
+
 ## Installation
 1.  Open the `.sln` file.
     _※Use Visual Studio 2022_
-2.  Change connection strings on the `appsettings.json` base on your server
-3.  Set `ASI.Basecode.WebApp` as the Startup project.
-4.  Clean and ReBuild the solution.
+2.  **Database Setup**: Run `Database_Setup.sql` in SQL Server (already done!)
+3.  Change connection strings on the `appsettings.json` base on your server
+4.  Set `ASI.Basecode.WebApp` as the Startup project.
+5.  Clean and ReBuild the solution.
 
 ## Code Structure
 
