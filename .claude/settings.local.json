@@ -3,7 +3,9 @@
     "allow": [
       "Bash(dotnet build:*)",
       "Bash(sqlcmd:*)",
-      "Bash(dotnet run:*)"
+      "Bash(dotnet run:*)",
+      "Bash(findstr:*)",
+      "Bash(dir)"
     ],
     "deny": [],
     "ask": []

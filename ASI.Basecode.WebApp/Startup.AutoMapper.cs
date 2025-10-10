@@ -26,7 +26,14 @@ namespace ASI.Basecode.WebApp
             public AutoMapperProfileConfiguration()
             {
                 CreateMap<UserViewModel, User>();
-                CreateMap<ProductViewModel, Product>().ReverseMap();
+
+                // Map from ViewModel to Entity - ignore audit fields to preserve existing values
+                CreateMap<ProductViewModel, Product>()
+                    .ForMember(dest => dest.CreatedBy, opt => opt.Ignore())
+                    .ForMember(dest => dest.CreatedTime, opt => opt.Ignore());
+
+                // Map from Entity to ViewModel
+                CreateMap<Product, ProductViewModel>();
             }
         }
     }
