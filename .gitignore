@@ -9,6 +9,7 @@
 *.svclog
 .vs/
 .vscode/settings.json
+.claude
 
 # Build results
 [Aa]rtifacts/
