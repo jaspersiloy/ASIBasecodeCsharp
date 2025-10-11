@@ -34,6 +34,16 @@ namespace ASI.Basecode.WebApp
 
                 // Map from Entity to ViewModel
                 CreateMap<Product, ProductViewModel>();
+
+                // Map from ViewModel to Entity - map BookTitle to Title and ignore audit fields
+                CreateMap<BookViewModel, Book>()
+                    .ForMember(dest => dest.Title, opt => opt.MapFrom(src => src.BookTitle))
+                    .ForMember(dest => dest.CreatedBy, opt => opt.Ignore())
+                    .ForMember(dest => dest.CreatedTime, opt => opt.Ignore());
+
+                // Map from Entity to ViewModel
+                CreateMap<Book, BookViewModel>()
+                    .ForMember(dest => dest.BookTitle, opt => opt.MapFrom(src => src.Title));
             }
         }
     }
